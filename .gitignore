@@ -1,0 +1,48 @@
+.gradle
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# Ignore binary files
+
+/.gradle/file-system.probe
+../../.gradle/8.3/executionHistory/executionHistory.bin
+.gradle/8.3/executionHistory/executionHistory.lock
+.gradle/8.3/fileHashes/fileHashes.bin
+.gradle/8.3/fileHashes/fileHashes.lock
+.gradle/8.3/fileHashes/resourceHashesCache.bin
+.gradle/buildOutputCleanup/buildOutputCleanup.lock
+.gradle/buildOutputCleanup/cache.properties
+.gradle/buildOutputCleanup/outputFiles.bin
+.idea/vcs.xml
+app/build/classes/java/main/soft2412_a1/Admin.class
+app/build/classes/java/main/soft2412_a1/App$1.class
+app/build/classes/java/main/soft2412_a1/App.class
+app/build/classes/java/main/soft2412_a1/Cart.class
+app/build/classes/java/main/soft2412_a1/Category.class
+app/build/classes/java/main/soft2412_a1/CreateTables.class
+app/build/classes/java/main/soft2412_a1/DBConnect.class
+app/build/classes/java/main/soft2412_a1/DeleteRecords.class
+app/build/classes/java/main/soft2412_a1/InsertRecords.class
+app/build/classes/java/main/soft2412_a1/Item.class
+app/build/classes/java/main/soft2412_a1/Menu.class
+app/build/classes/java/main/soft2412_a1/Order.class
+app/build/classes/java/main/soft2412_a1/SelectMenu.class
+app/build/classes/java/main/soft2412_a1/UpdateRecords.class
+app/build/classes/java/main/soft2412_a1/User.class
+app/build/classes/java/main/soft2412_a1/UserDisplay.class
+app/build/classes/java/main/soft2412_a1/ViewUtils.class
+app/build/tmp/compileJava/previous-compilation-data.bin
+app/database.db
+SOFT2412_A1/.gradle/buildOutputCleanup/buildOutputCleanup 2.lock
+SOFT2412_A1/.gradle/buildOutputCleanup/cache 2.properties
+SOFT2412_A1/app/build/classes/java/main/soft2412_a1/Admin 2.class
+SOFT2412_A1/app/build/distributions/.app.tar.icloud
+SOFT2412_A1/app/build/distributions/.app.zip.icloud
+
+*/java_pid74511.hprof
